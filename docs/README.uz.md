@@ -19,6 +19,10 @@ Moderatsiya, spamdan himoya, salomlashuv, qaydlar, rejalashtirilgan postlar, sta
   <img alt="source" src="badges/source.svg">
 </p>
 
+<p align="center">
+  <img alt="Telegram Bot API" src="badges/telegram-bot-api.svg"> <img alt="Button UI" src="badges/button-ui.svg"> <img alt="10 languages" src="badges/10-languages.svg"> <img alt="Telegram Stars" src="badges/telegram-stars.svg"> <img alt="No ads" src="badges/no-ads.svg"> <img alt="Closed source" src="badges/closed-source.svg">
+</p>
+
 <p align="center">[Русский](../README.md) · [English](README.en.md) · **O'zbek**</p>
 
 ## Bu nima
@@ -28,9 +32,38 @@ Global Help administratorning kundalik ishini o'z zimmasiga oladi: tartibni saql
 ## Bot ekranlari
 
 <table>
-<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Asosiy menyu: bot nimalarni qila oladi va bo'limlarga tezkor o'tish" width="260"><br><sub>Asosiy menyu: bot nimalarni qila oladi va bo'limlarga tezkor o'tish</sub></td><td align="center" valign="top"><img src="shots/about.jpg" alt="Bot haqida: buyruqlar, versiya, hujjatlar va yordam" width="260"><br><sub>Bot haqida: buyruqlar, versiya, hujjatlar va yordam</sub></td><td align="center" valign="top"><img src="shots/version.jpg" alt="0.5.0 versiyasi: yangiliklar foydalanuvchi tilida" width="260"><br><sub>0.5.0 versiyasi: yangiliklar foydalanuvchi tilida</sub></td></tr>
-<tr><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interfeys tilini tanlash, o'nta til" width="260"><br><sub>Interfeys tilini tanlash, o'nta til</sub></td><td align="center" valign="top"><img src="shots/commands.jpg" alt="Guruh buyruqlari ro'yxati (parcha)" width="260"><br><sub>Guruh buyruqlari ro'yxati (parcha)</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Asosiy menyu: bot nimalarni qila oladi va bo'limlarga tezkor o'tish" width="260"><br><sub>Asosiy menyu: bot nimalarni qila oladi va bo'limlarga tezkor o'tish</sub></td><td align="center" valign="top"><img src="shots/about.jpg" alt="Bot haqida: buyruqlar, versiya, hujjatlar va yordam" width="260"><br><sub>Bot haqida: buyruqlar, versiya, hujjatlar va yordam</sub></td><td align="center" valign="top"><img src="shots/channels.jpg" alt="Kanal vositalari: postlar, multipost, jadval, sovg'a o'yinlari" width="260"><br><sub>Kanal vositalari: postlar, multipost, jadval, sovg'a o'yinlari</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/business.jpg" alt="Telegram Business orqali shaxsiy chatlar: funksiya tugmalari" width="260"><br><sub>Telegram Business orqali shaxsiy chatlar: funksiya tugmalari</sub></td><td align="center" valign="top"><img src="shots/version.jpg" alt="0.5.0 versiyasi: yangiliklar foydalanuvchi tilida" width="260"><br><sub>0.5.0 versiyasi: yangiliklar foydalanuvchi tilida</sub></td><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interfeys tilini tanlash, o'nta til" width="260"><br><sub>Interfeys tilini tanlash, o'nta til</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/commands.jpg" alt="Guruh buyruqlari ro'yxati (parcha)" width="260"><br><sub>Guruh buyruqlari ro'yxati (parcha)</sub></td></tr>
 </table>
+
+## Botsiz va bot bilan
+
+| Vazifa | Qo'lda | Global Help bilan |
+|---|---|---|
+| Spam va reklama | Xabarlarni o'zingiz o'chirasiz, odamni banlaysiz | Filtrlar va antiflud o'zi ishlaydi |
+| Yangi a'zolar | Hammaga qoidalarni tushuntirasiz | Salomlashuv, kapcha va qoidalar avtomatik |
+| Kanal postlari | Kerakli vaqtda qo'lda joylaysiz | Jadval va multipost |
+| Sotuvchini tekshirish | Chatlardan sharh qidirasiz | Skam-baza bo'yicha nik orqali bir soniyada |
+| Sozlash | Buyruqlar va boshqa botlar to'plami | O'z tilingizda tugmali menyu |
+
+## Funksiyalar batafsil
+
+|  | Funksiya | Nima qiladi | Nimasi foydali |
+|---|---|---|---|
+| 🛡 | Moderatsiya | Ogohlantirish, vaqtincha yoki doimiy mute va ban, kik, faqat o'qish rejimi, unvon va belgilar | Qo'l mehnatisiz tartib, tushunarli jazo shkalasi |
+| 🚫 | Antispam va himoya | Antiflud, havola va reklama filtri, yangilar uchun kapcha, kanalga majburiy obuna, NSFW filtri, xabar uzunligi cheklovi | Chat toza qoladi, botlar va tasodifiy akkauntlar kira olmaydi |
+| 💳 | Rekvizitlar | Chatdagi karta va kripto hamyon raqamlari o'chiriladi | A'zolar firibgarlarga oldindan to'lovga aldanmaydi |
+| 🔎 | Skam-baza | Sotuvchini nik bo'yicha tekshirish, spamer belgilari, kanallar ro'yxati | Bitimdan oldin odamni tekshirish mumkin |
+| 📣 | Kanal vositalari | Post yaratish, multipost, avtoimzo, salomlashuv va xayrlashuv, jurnal, filtrlar, jadval, uzatish, sovg'a o'yinlari | Kanal bot bilan chatdan boshqariladi, begona xizmatlarsiz |
+| 🗓 | Jadval va avtomatik o'chirish | Rejalashtirilgan xabarlar, avtomatik o'chirish, guruh vaqt mintaqasi | Postlar aniq vaqtda chiqadi, keraksiz narsalar to'planmaydi |
+| 💬 | Telegram Business orqali shaxsiy chat | Shaxsiy suhbatlar uchun funksiya tugmalari: yuklab olish, o'yinlar, aylana va ovoz, tarjima, profil tekshiruvi, «chetda» avtojavob | Shaxsiy chatlarda yordam. Faqat Telegram Premium bilan Telegram Business orqali ishlaydi |
+| 📊 | Statistika va reputatsiya | Top va kun topi, guruh statistikasi, a'zolar reputatsiyasi | Kim faol va chat qanday o'sayotgani ko'rinadi |
+| 🎮 | O'yinlar va hazillar | Kubik, dart, futbol, basketbol, boulling, tanga, ruletka, duellar, nikohlar, hazil javoblar | Jonli muloqot va a'zolarning ishtiroki |
+| 🎬 | Media | Videoni aylanaga, ovozni matnga, video va musiqani ovozga aylantirish, stikerlar, QR-kodlar, tarjima | Alohida ilovalarsiz kerakli mayda imkoniyatlar |
+| 🌍 | 10 til | Har bir tugma, maslahat va xato to'liq tarjima qilingan, guruh tili alohida sozlanadi | Bot turli mamlakat a'zolariga tushunarli |
+| ⚡ | Tezlik | Menyu, «Mening guruhlarim» va sozlamalar kechikishsiz ochiladi | Katta chatlarda ham qulay boshqaruv |
+| ⭐ | Reklamasiz | Telegram Stars evaziga obuna | Bot maslahatlari guruhlaringizga yuborilmaydi |
 
 ## Imkoniyatlar
 
@@ -90,6 +123,20 @@ Buyruqlar bot administrator bo'lgan guruhda ishlaydi. Quyida asosiylari, to'liq 
 | `/timezone` | guruh vaqt mintaqasi |
 | `/sticker /gif /pack /qr` | stiker, GIF, stikerpak, QR-kodlar |
 | `/support` | yordamga yozish |
+
+## Texnologiyalar umumiy ko'rinishda
+
+|  | Nima | Qisqacha |
+|---|---|---|
+| 🤖 | Platforma | Telegram Bot API, guruh, kanal va shaxsiy chatlarda ishlaydi |
+| 🧩 | Interfeys | Bannerli tugmali menyular, buyruqsiz sozlash |
+| 🌐 | Tillar | 10 ta to'liq interfeys tili |
+| ⭐ | Obuna to'lovi | Telegram Stars |
+| 🗄 | Ma'lumotlar | Chat sozlamalari va statistikasi egasining serverida saqlanadi |
+| 🔒 | Kirish | Bot faqat yoqilgan funksiyalar va berilgan huquqlar uchun kerakli narsani ko'radi |
+| 🔐 | Manba kodi | Yopiq |
+
+Ichki tuzilishini oshkor qilmaymiz: bu repozitoriyda faqat xizmat tavsifi.
 
 ## Interfeys tillari
 

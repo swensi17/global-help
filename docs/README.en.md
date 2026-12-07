@@ -19,6 +19,10 @@ Moderation, spam protection, welcome messages, notes, scheduled posts, statistic
   <img alt="source" src="badges/source.svg">
 </p>
 
+<p align="center">
+  <img alt="Telegram Bot API" src="badges/telegram-bot-api.svg"> <img alt="Button UI" src="badges/button-ui.svg"> <img alt="10 languages" src="badges/10-languages.svg"> <img alt="Telegram Stars" src="badges/telegram-stars.svg"> <img alt="No ads" src="badges/no-ads.svg"> <img alt="Closed source" src="badges/closed-source.svg">
+</p>
+
 <p align="center">[Русский](../README.md) · **English** · [O'zbek](README.uz.md)</p>
 
 ## What it is
@@ -28,9 +32,38 @@ Global Help takes over the routine of a chat admin: keeps order, greets newcomer
 ## Screens
 
 <table>
-<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Main menu: what the bot can do and quick access to sections" width="260"><br><sub>Main menu: what the bot can do and quick access to sections</sub></td><td align="center" valign="top"><img src="shots/about.jpg" alt="About: commands, version, documents and support" width="260"><br><sub>About: commands, version, documents and support</sub></td><td align="center" valign="top"><img src="shots/version.jpg" alt="Version 0.5.0: what's new, in the user's language" width="260"><br><sub>Version 0.5.0: what's new, in the user's language</sub></td></tr>
-<tr><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interface language picker, ten languages" width="260"><br><sub>Interface language picker, ten languages</sub></td><td align="center" valign="top"><img src="shots/commands.jpg" alt="Group command list (excerpt)" width="260"><br><sub>Group command list (excerpt)</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Main menu: what the bot can do and quick access to sections" width="260"><br><sub>Main menu: what the bot can do and quick access to sections</sub></td><td align="center" valign="top"><img src="shots/about.jpg" alt="About: commands, version, documents and support" width="260"><br><sub>About: commands, version, documents and support</sub></td><td align="center" valign="top"><img src="shots/channels.jpg" alt="Channel tools: posts, multipost, schedule, giveaways" width="260"><br><sub>Channel tools: posts, multipost, schedule, giveaways</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/business.jpg" alt="Private chats via Telegram Business: feature switches" width="260"><br><sub>Private chats via Telegram Business: feature switches</sub></td><td align="center" valign="top"><img src="shots/version.jpg" alt="Version 0.5.0: what's new, in the user's language" width="260"><br><sub>Version 0.5.0: what's new, in the user's language</sub></td><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interface language picker, ten languages" width="260"><br><sub>Interface language picker, ten languages</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/commands.jpg" alt="Group command list (excerpt)" width="260"><br><sub>Group command list (excerpt)</sub></td></tr>
 </table>
+
+## Without the bot and with it
+
+| Task | By hand | With Global Help |
+|---|---|---|
+| Spam and ads | You delete messages and ban people | Filters and antiflood work on their own |
+| Newcomers | Everyone gets the rules explained | Greeting, captcha and rules automatically |
+| Channel posts | Published manually at the right time | Schedule and multipost |
+| Checking a seller | Searching reviews across chats | Scam base lookup by username in a second |
+| Setup | A pile of commands and third-party bots | A button menu in your language |
+
+## Features in detail
+
+|  | Feature | What it does | Why it helps |
+|---|---|---|---|
+| 🛡 | Moderation | Warnings, timed or permanent mute and ban, kick, read-only mode, titles and tags | Order in the chat without manual routine, punishments on a clear scale |
+| 🚫 | Antispam and protection | Antiflood, link and ad filter, captcha for newcomers, mandatory channel subscription, NSFW filter, message length limit | The chat stays clean, bots and random accounts do not get in |
+| 💳 | Payment details | Card numbers and crypto wallets in chat are removed | Members are not lured into prepaying scammers |
+| 🔎 | Scam base | Seller lookup by username, spammer marks, whitelist of channels | Check a person before a deal |
+| 📣 | Channel tools | Create post, multipost, auto signature, welcome and goodbye, journal, filters, schedule, forwarding, giveaways | Run a channel from a chat with the bot, no third-party services |
+| 🗓 | Schedule and auto-delete | Scheduled messages, auto-delete, group time zone | Posts go out on time, junk does not pile up |
+| 💬 | Private chats via Telegram Business | Feature switches for private dialogues: downloads, games, circle and voice, translation, profile check, “away” auto reply | Help in private chats. Works only with Telegram Premium through Telegram Business |
+| 📊 | Statistics and reputation | Top and top of the day, group stats, member reputation | See who is active and how the chat grows |
+| 🎮 | Games and fun | Dice, darts, football, basketball, bowling, coin, roulette, duels, marriages, playful answers | Lively communication and engagement |
+| 🎬 | Media | Video to circle, voice to text, video and music to voice, stickers, QR codes, translation | Handy little things without separate apps |
+| 🌍 | 10 languages | Every button, hint and error is fully translated, the group language is set separately | The bot is clear to members from different countries |
+| ⚡ | Speed | Menu, “My groups” and settings open without delay | Comfortable administration even in large chats |
+| ⭐ | No ads | Telegram Stars subscription | Bot hints are not sent to your groups |
 
 ## Features
 
@@ -96,6 +129,20 @@ Commands work in a group where the bot is an administrator. The main ones are be
 | `/duel /acceptduel` | duel with a member |
 | `/marry /divorce` | marriages between members |
 | `/support` | contact support |
+
+## Technology at a glance
+
+|  | What | In short |
+|---|---|---|
+| 🤖 | Platform | Telegram Bot API, works in groups, channels and private chats |
+| 🧩 | Interface | Button menus with banners, setup without commands |
+| 🌐 | Languages | 10 complete interface languages |
+| ⭐ | Subscription payment | Telegram Stars |
+| 🗄 | Data | Chat settings and statistics are stored on the owner's server |
+| 🔒 | Access | The bot sees only what the enabled features and granted rights require |
+| 🔐 | Source code | Closed |
+
+We do not disclose the internals: this repository only describes the service.
 
 ## Interface languages
 
