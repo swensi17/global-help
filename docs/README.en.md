@@ -8,8 +8,10 @@
 Moderation, spam protection, welcome messages, notes, scheduled posts, statistics and fun commands for members. Everything is button-driven, the interface speaks 10 languages.</p>
 
 <p align="center">
-  <a href="https://t.me/GBservise_bot"><b>Open the bot @GBservise_bot</b></a>
+  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Bot" src="brand/button-bot-en.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Author" src="brand/button-dm-en.svg" width="20%"></a>
 </p>
+
+<p align="center"><a href="https://t.me/GBservise_bot"><b>Open the bot @GBservise_bot</b></a></p>
 
 <p align="center">
   <img alt="version" src="badges/version.svg">

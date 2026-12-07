@@ -8,8 +8,10 @@
 Модерация, защита от спама, приветствия, заметки, расписание постов, статистика и игры для участников. Всё управляется кнопками, интерфейс на 10 языках.</p>
 
 <p align="center">
-  <a href="https://t.me/GBservise_bot"><b>Открыть бота @GBservise_bot</b></a>
+  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Бот" src="docs/brand/button-bot-ru.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Автор" src="docs/brand/button-dm-ru.svg" width="20%"></a>
 </p>
+
+<p align="center"><a href="https://t.me/GBservise_bot"><b>Открыть бота @GBservise_bot</b></a></p>
 
 <p align="center">
   <img alt="version" src="docs/badges/version.svg">

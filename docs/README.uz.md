@@ -8,8 +8,10 @@
 Moderatsiya, spamdan himoya, salomlashuv, qaydlar, rejalashtirilgan postlar, statistika va a'zolar uchun o'yinlar. Hammasi tugmalar bilan boshqariladi, interfeys 10 tilda.</p>
 
 <p align="center">
-  <a href="https://t.me/GBservise_bot"><b>Botni ochish @GBservise_bot</b></a>
+  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Bot" src="brand/button-bot-uz.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Muallif" src="brand/button-dm-uz.svg" width="20%"></a>
 </p>
+
+<p align="center"><a href="https://t.me/GBservise_bot"><b>Botni ochish @GBservise_bot</b></a></p>
 
 <p align="center">
   <img alt="version" src="badges/version.svg">
