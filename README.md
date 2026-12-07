@@ -8,7 +8,7 @@
 Модерация, защита от спама, приветствия, заметки, расписание постов, статистика и игры для участников. Всё управляется кнопками, интерфейс на 10 языках.</p>
 
 <p align="center">
-  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Бот" src="docs/brand/button-bot-ru.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Автор" src="docs/brand/button-dm-ru.svg" width="20%"></a>
+  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Бот" src="docs/brand/button-bot-ru.svg" width="25%"></a><a href="https://t.me/Global_Servises"><img alt="Telegram: Канал" src="docs/brand/button-channel-ru.svg" width="25%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Автор" src="docs/brand/button-dm-ru.svg" width="25%"></a>
 </p>
 
 <p align="center"><a href="https://t.me/GBservise_bot"><b>Открыть бота @GBservise_bot</b></a></p>
@@ -217,6 +217,7 @@ Global Help берёт на себя рутину администратора: 
 |---|---|
 | Бот | [@GBservise_bot](https://t.me/GBservise_bot) |
 | Автор | [@swensi17](https://t.me/swensi17) |
+| Канал | [@Global_Servises](https://t.me/Global_Servises) |
 
 ## Документы
 

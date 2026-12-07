@@ -8,7 +8,7 @@
 Moderation, spam protection, welcome messages, notes, scheduled posts, statistics and fun commands for members. Everything is button-driven, the interface speaks 10 languages.</p>
 
 <p align="center">
-  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Bot" src="brand/button-bot-en.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Author" src="brand/button-dm-en.svg" width="20%"></a>
+  <a href="https://t.me/GBservise_bot"><img alt="Telegram: Bot" src="brand/button-bot-en.svg" width="25%"></a><a href="https://t.me/Global_Servises"><img alt="Telegram: Channel" src="brand/button-channel-en.svg" width="25%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Author" src="brand/button-dm-en.svg" width="25%"></a>
 </p>
 
 <p align="center"><a href="https://t.me/GBservise_bot"><b>Open the bot @GBservise_bot</b></a></p>
@@ -216,6 +216,7 @@ The group administrator is responsible for the rules of their chat and for the b
 |---|---|
 | Bot | [@GBservise_bot](https://t.me/GBservise_bot) |
 | Author | [@swensi17](https://t.me/swensi17) |
+| Channel | [@Global_Servises](https://t.me/Global_Servises) |
 
 ## Documents
 
